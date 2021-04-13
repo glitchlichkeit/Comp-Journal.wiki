@@ -2,7 +2,7 @@ Welcome to the Comp-Journal wiki!
 
 The goal of the journal is to be as comprehensive as possible, without swamping readers in
 extraneous detail.  It isn't obvious a priori, however, which details are extraneous, and so
-I foresee this "Wiki" providing a space to add context the journal that hopefully allows a 
+I foresee this "Wiki" providing a space to add context that hopefully allows a 
 more faithful reconstruction of how ideas are hopefully explored and developed (or not.)
 
 I might also use it to express my own approximate state of knowledge about the foundational work
